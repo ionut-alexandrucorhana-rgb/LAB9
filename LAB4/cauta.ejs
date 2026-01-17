@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Search Results</title>
+            <!-- Tailwind CSS CDN -->
+            <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+        </head>
+        <body class="bg-gray-100 font-sans h-screen">
+
+            <div class="container mx-auto p-6 max-w-lg text-center bg-white rounded-lg shadow-md pt-14">
+                <h1 class="text-3xl font-bold text-gray-800 mb-4">Search Results</h1>
+                <p class="text-gray-600 mb-6">Results for: <span class="font-semibold">${searchTerm}</span></p>
+                
+                <div class="result text-left bg-gray-50 p-4 rounded-lg shadow-sm">
+                ${resultHtml}
+                </div>
+
+                <div class="mt-6 space-x-4">
+                    <button 
+                        onclick="window.location.href='/register'" 
+                        class="px-6 py-2 bg-blue-600 text-white font-medium rounded-lg hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        Add New User
+                    </button>
+                    <button 
+                        onclick="window.location.href='/'" 
+                        class="px-6 py-2 bg-gray-300 text-gray-700 font-medium rounded-lg hover:bg-gray-400 focus:outline-none focus:ring-2 focus:ring-gray-400">
+                        Return to Search
+                    </button>
+                </div>
+            </div>
+
+        </body>
+        </html>

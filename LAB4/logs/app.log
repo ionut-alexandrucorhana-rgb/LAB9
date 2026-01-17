@@ -1,0 +1,18 @@
+{"level":"info","message":"Server started","port":3000,"timestamp":"2026-01-16T18:20:06.835Z"}
+{"level":"info","message":"Connected to the SQLite database","timestamp":"2026-01-16T18:20:06.841Z"}
+{"level":"info","message":"Users table is ready.","timestamp":"2026-01-16T18:20:06.844Z"}
+{"duration":"9ms","ip":"::1","level":"info","message":"Completed request","method":"GET","statusCode":200,"timestamp":"2026-01-16T18:20:12.926Z","url":"/"}
+{"duration":"2ms","ip":"::1","level":"info","message":"Completed request","method":"GET","statusCode":304,"timestamp":"2026-01-16T18:20:14.034Z","url":"/"}
+{"duration":"5ms","ip":"::1","level":"info","message":"Completed request","method":"GET","statusCode":200,"timestamp":"2026-01-16T18:20:16.784Z","url":"/cauta?q="}
+{"duration":"1ms","ip":"::1","level":"info","message":"Completed request","method":"GET","statusCode":304,"timestamp":"2026-01-16T18:20:18.328Z","url":"/"}
+{"duration":"2ms","ip":"::1","level":"info","message":"Completed request","method":"GET","statusCode":304,"timestamp":"2026-01-16T18:20:20.585Z","url":"/cauta?q=cor"}
+{"duration":"1ms","ip":"::1","level":"info","message":"Completed request","method":"GET","statusCode":304,"timestamp":"2026-01-16T18:20:23.585Z","url":"/"}
+{"level":"info","message":"Server started","port":3000,"timestamp":"2026-01-16T18:23:41.750Z"}
+{"level":"info","message":"Connected to the SQLite database","timestamp":"2026-01-16T18:23:41.759Z"}
+{"level":"info","message":"Users table is ready.","timestamp":"2026-01-16T18:23:41.773Z"}
+{"duration":"14ms","ip":"::1","level":"info","message":"Completed request","method":"GET","statusCode":200,"timestamp":"2026-01-16T18:23:44.341Z","url":"/"}
+{"duration":"5ms","ip":"::1","level":"info","message":"Completed request","method":"GET","statusCode":200,"timestamp":"2026-01-16T18:23:46.249Z","url":"/cauta?q="}
+{"duration":"9ms","ip":"::1","level":"info","message":"Completed request","method":"GET","statusCode":304,"timestamp":"2026-01-16T18:23:48.844Z","url":"/login"}
+{"duration":"4ms","ip":"::1","level":"info","message":"Completed request","method":"POST","statusCode":302,"timestamp":"2026-01-16T18:23:51.322Z","url":"/verificare"}
+{"duration":"4ms","ip":"::1","level":"info","message":"Completed request","method":"GET","statusCode":304,"timestamp":"2026-01-16T18:23:51.332Z","url":"/contulmeu"}
+{"duration":"2ms","ip":"::1","level":"info","message":"Completed request","method":"GET","statusCode":302,"timestamp":"2026-01-16T18:23:56.960Z","url":"/private"}
